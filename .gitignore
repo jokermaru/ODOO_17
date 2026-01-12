@@ -1,0 +1,73 @@
+﻿################################################################################
+# This .gitignore file was automatically created by Microsoft(R) Visual Studio.
+################################################################################
+ 
+/.vs/ODOO-YXE/v17
+/.vs/ODOO-YXE/FileContentIndex
+/.vs/slnx.sqlite
+
+# Ignore Python bytecode and cache
+__pycache__/
+*.py[cod]
+*.swp
+*.swo
+# Ignore compiled files
+*.o
+*.so
+*.dll
+*.dylib
+# Ignore virtual environments
+venv/
+.env/
+*.egg-info/
+pip-log.txt
+pip-delete-this-directory.txt
+# Ignore logs and temp files
+*.log
+*.bak
+*.tmp
+.DS_Store
+Thumbs.db
+
+# Ignore Odoo-specific files
+odoo.conf
+odoo.log
+addons/custom_addons
+
+# Ignore databases and sessions
+*.db
+*.sql
+*.session
+*.sessions/
+# Ignore Odoo instance-specific files
+*.crt
+*.key
+*.pem
+filestore/
+backup/
+lib/
+localaddons/
+node_modules/
+# Ignore Odoo.sh-specific files
+__manifest__.pyc
+.envrc
+.idea/
+.vscode/
+*.code-workspace
+*.pytest_cache/
+
+
+# Ignore vsidx files
+*.vsidx
+# Ignore Python cache files
+*.pyc
+*.pyo
+*.pyd
+__pycache__/
+
+# Ignore temporary files
+tmp_*
+*.tmp
+*.sess
+/.vs/ODOO-DEC/
+odoo.conf
